@@ -29,11 +29,12 @@ Meskipun antusiasme komunitas sangat tinggi, keputusan manajer FPL yang hanya me
 
 ### Sumber Dataset
 - **Repositori:** [vaastav/Fantasy-Premier-League](https://github.com/vaastav/Fantasy-Premier-League)
-- **File yang Digunakan:** `merged_gw.csv` dari beberapa musim (misal `2021-22`, `2022-23`, `2023-24`, `2024-25`)
-- **Karakteristik Dataset:**
-  - Jumlah baris: **> 80.000+ baris** (memenuhi syarat minimal 50.000 data tabular)
-  - Jumlah kolom: **35–45 kolom asli** + fitur rekayasa (*feature engineering*), memenuhi syarat minimal 12 kolom
-  - Target (`high_return_next_gw`): Klasifikasi biner (`1` jika `next_gw_points >= 6`, `0` jika `< 6`)
+- **File yang Digunakan:** `merged_gw.csv` dari 4 musim lengkap (`2021-22`, `2022-23`, `2023-24`, `2024-25`), diunduh secara *reproducible* melalui `src/download_data.py`.
+- **Karakteristik Dataset (Terverifikasi):**
+  - Jumlah baris mentah gabungan: **109.282 baris**
+  - Jumlah baris berlabel siap latih (setelah agregasi *Double Gameweek* & *target shift* `GW t+1` per musim): **100.903 baris** *(memenuhi syarat minimal 50.000 data tabular)*
+  - Jumlah kolom irisan yang konsisten di 4 musim: **37 kolom** *(memenuhi syarat minimal 12 kolom)* + fitur rekayasa (*rolling form* & info jadwal GW berikutnya)
+  - Target (`high_return_next_gw`): Klasifikasi biner (`1` jika `next_gw_points >= 6` sebanyak **8.025 baris / 7,95%**, `0` jika `< 6` sebanyak **92.878 baris / 92,05%**)
 
 ---
 
