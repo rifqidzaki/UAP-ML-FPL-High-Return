@@ -1,4 +1,4 @@
-# Prediksi Pemain Fantasy Premier League "High Return" pada Gameweek Berikutnya Menggunakan Feedforward Neural Network dan XGBoost
+# Prediksi Performa Pemain Fantasy Premier League pada Budaya Fantasy Football Menggunakan Feedforward Neural Network dan XGBoost dengan Explainable AI (SHAP)
 
 [![Python](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](https://www.python.org/)
 [![Streamlit](https://img.shields.io/badge/Streamlit-Web%20App-FF4B4B.svg)](https://streamlit.io/)
