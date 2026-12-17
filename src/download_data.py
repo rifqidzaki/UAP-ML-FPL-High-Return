@@ -4,7 +4,7 @@ from pathlib import Path
 import urllib.request
 import pandas as pd
 
-SEASONS = ["2021-22", "2022-23", "2023-24", "2024-25"]
+SEASONS = ["2023-24", "2024-25", "2025-26"]
 BASE_URL = (
     "https://raw.githubusercontent.com/vaastav/Fantasy-Premier-League/master/data"
 )

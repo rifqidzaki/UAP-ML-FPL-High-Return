@@ -29,12 +29,12 @@ Meskipun antusiasme komunitas sangat tinggi, keputusan manajer FPL yang hanya me
 
 ### Sumber Dataset
 - **Repositori:** [vaastav/Fantasy-Premier-League](https://github.com/vaastav/Fantasy-Premier-League)
-- **File yang Digunakan:** `merged_gw.csv` dari 4 musim lengkap (`2021-22`, `2022-23`, `2023-24`, `2024-25`), diunduh secara *reproducible* melalui `src/download_data.py`.
+- **File yang Digunakan:** `merged_gw.csv` dari 3 musim terbaru lengkap (`2023-24`, `2024-25`, `2025-26`), diunduh secara *reproducible* melalui `src/download_data.py`.
 - **Karakteristik Dataset (Terverifikasi):**
-  - Jumlah baris mentah gabungan: **109.282 baris**
-  - Jumlah baris berlabel siap latih (setelah agregasi *Double Gameweek* & *target shift* `GW t+1` per musim): **100.903 baris** *(memenuhi syarat minimal 50.000 data tabular)*
-  - Jumlah kolom irisan yang konsisten di 4 musim: **37 kolom** *(memenuhi syarat minimal 12 kolom)* + fitur rekayasa (*rolling form* & info jadwal GW berikutnya)
-  - Target (`high_return_next_gw`): Klasifikasi biner (`1` jika `next_gw_points >= 6` sebanyak **8.025 baris / 7,95%**, `0` jika `< 6` sebanyak **92.878 baris / 92,05%**)
+  - Jumlah baris mentah gabungan: **87.087 baris**
+  - Jumlah baris berlabel siap latih (setelah agregasi *Double Gameweek* & *target shift* `GW t+1` per musim): **82.796 baris** *(memenuhi syarat minimal 50.000 data tabular)*
+  - Jumlah kolom irisan yang konsisten di 3 musim: **42 kolom** *(memenuhi syarat minimal 12 kolom, termasuk metrik analitik `expected_goals`, `expected_assists`, `expected_goal_involvements`, `expected_goals_conceded`)* + fitur rekayasa (*rolling form* & info jadwal GW berikutnya)
+  - Target (`high_return_next_gw`): Klasifikasi biner (`1` jika `next_gw_points >= 6` sebanyak **5.966 baris / 7,21%**, `0` jika `< 6` sebanyak **76.830 baris / 92,79%**)
 
 ---
 
