@@ -1,0 +1,72 @@
+{
+  "seasons": [
+    "2023-24",
+    "2024-25",
+    "2025-26"
+  ],
+  "total_labeled_rows": 82509,
+  "num_core_features": 18,
+  "core_features": [
+    "position",
+    "value",
+    "selected",
+    "pts_roll3",
+    "mins_roll3",
+    "starts_roll3",
+    "xgi_roll3",
+    "bps_roll3",
+    "ict_roll3",
+    "pts_roll5",
+    "mins_roll5",
+    "xg_roll5",
+    "xa_roll5",
+    "xgc_roll5",
+    "last_gw_points",
+    "transfers_balance",
+    "next_was_home",
+    "next_opp_conceded_roll5"
+  ],
+  "numeric_features": [
+    "value",
+    "selected",
+    "pts_roll3",
+    "mins_roll3",
+    "starts_roll3",
+    "xgi_roll3",
+    "bps_roll3",
+    "ict_roll3",
+    "pts_roll5",
+    "mins_roll5",
+    "xg_roll5",
+    "xa_roll5",
+    "xgc_roll5",
+    "last_gw_points",
+    "transfers_balance",
+    "next_was_home",
+    "next_opp_conceded_roll5"
+  ],
+  "categorical_features": [
+    "position"
+  ],
+  "high_return_threshold": 6,
+  "overall_high_return_count": 5830,
+  "overall_high_return_rate": 0.0707,
+  "splits": {
+    "train": {
+      "rows": 47317,
+      "high_return_count": 3369,
+      "high_return_rate": 0.0712
+    },
+    "val": {
+      "rows": 6695,
+      "high_return_count": 462,
+      "high_return_rate": 0.069
+    },
+    "test": {
+      "rows": 28497,
+      "high_return_count": 1999,
+      "high_return_rate": 0.0701
+    }
+  },
+  "processed_file": "fpl_features_3seasons.parquet"
+}

@@ -1,0 +1,107 @@
+[
+  {
+    "feature": "mins_roll3",
+    "label": "Rata-rata Menit (3 GW)",
+    "mean_abs_shap": 0.97098
+  },
+  {
+    "feature": "selected",
+    "label": "Kepemilikan (Selected)",
+    "mean_abs_shap": 0.35085
+  },
+  {
+    "feature": "value",
+    "label": "Harga Pemain (\u00a3m)",
+    "mean_abs_shap": 0.31313
+  },
+  {
+    "feature": "last_gw_points",
+    "label": "Poin GW Terakhir",
+    "mean_abs_shap": 0.29063
+  },
+  {
+    "feature": "ict_roll3",
+    "label": "Rata-rata ICT Index (3 GW)",
+    "mean_abs_shap": 0.25628
+  },
+  {
+    "feature": "pos_MID",
+    "label": "Posisi: MID",
+    "mean_abs_shap": 0.11859
+  },
+  {
+    "feature": "xg_roll5",
+    "label": "Rata-rata xG (5 GW)",
+    "mean_abs_shap": 0.11192
+  },
+  {
+    "feature": "mins_roll5",
+    "label": "Rata-rata Menit (5 GW)",
+    "mean_abs_shap": 0.09938
+  },
+  {
+    "feature": "pos_DEF",
+    "label": "Posisi: DEF",
+    "mean_abs_shap": 0.09342
+  },
+  {
+    "feature": "next_opp_conceded_roll5",
+    "label": "Kebobolan Lawan (5 Laga Terakhir)",
+    "mean_abs_shap": 0.07721
+  },
+  {
+    "feature": "next_was_home",
+    "label": "Main Kandang (GW Berikutnya)",
+    "mean_abs_shap": 0.07253
+  },
+  {
+    "feature": "xgc_roll5",
+    "label": "Rata-rata xGC (5 GW)",
+    "mean_abs_shap": 0.06197
+  },
+  {
+    "feature": "transfers_balance",
+    "label": "Net Transfer (GW Terakhir)",
+    "mean_abs_shap": 0.05732
+  },
+  {
+    "feature": "pts_roll5",
+    "label": "Rata-rata Poin (5 GW)",
+    "mean_abs_shap": 0.04324
+  },
+  {
+    "feature": "pts_roll3",
+    "label": "Rata-rata Poin (3 GW)",
+    "mean_abs_shap": 0.03315
+  },
+  {
+    "feature": "bps_roll3",
+    "label": "Rata-rata BPS (3 GW)",
+    "mean_abs_shap": 0.03154
+  },
+  {
+    "feature": "xgi_roll3",
+    "label": "Rata-rata xGI (3 GW)",
+    "mean_abs_shap": 0.02879
+  },
+  {
+    "feature": "xa_roll5",
+    "label": "Rata-rata xA (5 GW)",
+    "mean_abs_shap": 0.01629
+  },
+  {
+    "feature": "pos_GK",
+    "label": "Posisi: GK",
+    "mean_abs_shap": 0.01124
+  },
+  {
+    "feature": "pos_FWD",
+    "label": "Posisi: FWD",
+    "mean_abs_shap": 0.00544
+  },
+  {
+    "feature": "starts_roll3",
+    "label": "Rasio Starter (3 GW)",
+    "mean_abs_shap": 0.00444
+  }
+]
